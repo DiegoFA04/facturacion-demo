@@ -8,3 +8,5 @@ en el código y un redondeo mal hecho) para que Qualiforge los detecte y propong
 ```bash
 mvn test        # Java 21 + Maven; JUnit 5
 ```
+
+prueba de evaluacion automatica
